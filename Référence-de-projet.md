@@ -1,6 +1,6 @@
 # EatAtSchool
 
-###Organigrame
+### Organigrame
 PO : Tiago Ottavio, Gaël, Clément.
 
 
