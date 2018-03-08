@@ -16,7 +16,7 @@ GitHub: Stockage des Backups du projet.
 ### Base de données
 PHPMyAdmin
 ### Planning
-Gantt: à chaque nouvelle assignation de tâches. Ajoutez-vous à la tâche en tant que ressource.
+Gantt: À chaque nouvelle assignation de tâches. Ajoutez-vous à la tâche en tant que ressource.  
 [lien vers le gantt](https://google.gantter.com/gantterforgoogleapps/index.html?fileID=1SXplrEGKNTfR6H1Z9oXDIHzcfLqH9Eaj#amode=normal&fileID=1SXplrEGKNTfR6H1Z9oXDIHzcfLqH9Eaj)
 * 
 
