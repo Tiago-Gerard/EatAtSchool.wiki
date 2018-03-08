@@ -8,15 +8,15 @@ Serveur proxmox: Stockage du service WEB et de la base de données.
      * IP du container: 10.134.98.158  
      * Protocole: SSH  
      * Utilisateur: admin  
-     * Mot de passe: IFA-P3A    
+     * Mot de passe: IFA-P3A  
 ### Stockage doc
 Google Drive: Stockage des différents documents du projet.  
-### Versionning & backup
+### Versioning & backup
 GitHub: Stockage des Backups du projet.
-### base de données
+### Base de données
 PHPMyAdmin
-### planning
-Gant: à chaque nouvelle assignation de tâches. Ajoutez-vous à la tâche en tant que ressource.
+### Planning
+Gantt: à chaque nouvelle assignation de tâches. Ajoutez-vous à la tâche en tant que ressource.
 [lien vers le gantt](https://google.gantter.com/gantterforgoogleapps/index.html?fileID=1SXplrEGKNTfR6H1Z9oXDIHzcfLqH9Eaj#amode=normal&fileID=1SXplrEGKNTfR6H1Z9oXDIHzcfLqH9Eaj)
 * 
 
