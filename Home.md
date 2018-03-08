@@ -11,6 +11,11 @@ Serveur proxmox: Stockage du service WEB et de la base de données.
      * Mot de passe: IFA-P3A    
 Google Drive: Stockage des différents documents du projet.  
 GitHub: Stockage des Backups du projet.
+PHPMyAdmin: Base de données
+
+Gant: à chaque nouvelle assignation de tâches. Ajoutez-vous à la tâche en tant que ressource.
+[lien vers le gantt](https://google.gantter.com/gantterforgoogleapps/index.html?fileID=1SXplrEGKNTfR6H1Z9oXDIHzcfLqH9Eaj#amode=normal&fileID=1SXplrEGKNTfR6H1Z9oXDIHzcfLqH9Eaj)
+* 
 
 ### 
 
