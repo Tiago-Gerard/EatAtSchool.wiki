@@ -24,7 +24,7 @@ Gantt: À chaque nouvelle assignation de tâches, ajoutez-vous à la tâche en t
 [Lien vers le Gantt](https://google.gantter.com/gantterforgoogleapps/index.html?fileID=1SXplrEGKNTfR6H1Z9oXDIHzcfLqH9Eaj#amode=normal&fileID=1SXplrEGKNTfR6H1Z9oXDIHzcfLqH9Eaj)
 
 ### Tuto Android HTTP GET
-https://developer.android.com/training/volley/simple.html#java)
+https://developer.android.com/training/volley/simple.html#java
 
 
 
