@@ -10,6 +10,7 @@ Serveur proxmox: Stockage du service WEB et de la base de données.
      * Utilisateur: admin  
      * Mot de passe: IFA-P3A 
 ### PHPMYADMIN
+     * Lien: 10.134.98.158/phpmyadmin
      * Utilisateur: admin  
      * Mot de passe: eatatschool
 ### Stockage doc
