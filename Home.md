@@ -14,7 +14,7 @@ Google Drive: Stockage des différents documents du projet.
 ### Versioning & backup
 GitHub: Stockage des Backups du projet.
 ### Base de données
-PHPMyAdmin : [Lien vers le PHPMyAdmin](10.134.98.158/phpmyadmin)
+PHPMyAdmin : [Lien vers le PHPMyAdmin](http://10.134.98.158/phpmyadmin)
 ### Planning
 Gantt: À chaque nouvelle assignation de tâches, ajoutez-vous à la tâche en tant que ressource.  
 [Lien vers le Gantt](https://google.gantter.com/gantterforgoogleapps/index.html?fileID=1SXplrEGKNTfR6H1Z9oXDIHzcfLqH9Eaj#amode=normal&fileID=1SXplrEGKNTfR6H1Z9oXDIHzcfLqH9Eaj)
