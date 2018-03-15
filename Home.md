@@ -8,7 +8,10 @@ Serveur proxmox: Stockage du service WEB et de la base de données.
      * IP du container: 10.134.98.158  
      * Protocole: SSH  
      * Utilisateur: admin  
-     * Mot de passe: IFA-P3A  
+     * Mot de passe: IFA-P3A 
+### PHPMYADMIN
+     * Utilisateur: admin  
+     * Mot de passe: eatatschool
 ### Stockage doc
 Google Drive: Stockage des différents documents du projet.  
 ### Versioning & backup
