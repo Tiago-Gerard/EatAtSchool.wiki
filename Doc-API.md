@@ -1,3 +1,5 @@
+
+***
 # lien 10.134.98.158/rest/
 
 # restaurants/
@@ -88,3 +90,4 @@
 * id (id du Restaurant) : int
 ### output
 * siteWebRestaurant : string
+***
