@@ -1,4 +1,6 @@
-# restaurants
+# lien 10.134.98.158/rest/
+
+# restaurants/
 ## create.php
 * nom : string
 * lon (longitude) : float
@@ -6,7 +8,7 @@
 * livraison : boolean
 * condition : string
 
-# ecoles
+# ecoles/
 ## create.php
 * nom : string
 * lon (longitude) : float
