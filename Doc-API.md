@@ -13,3 +13,11 @@
 * nom : string
 * lon (longitude) : float
 * lat (latitude) : float
+
+# menus/
+## create.php (method POST)
+* nom : string
+* prix : int
+* boisson : boolean
+* composition : string
+* idRestaurant : int
