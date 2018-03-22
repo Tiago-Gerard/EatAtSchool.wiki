@@ -1,7 +1,7 @@
 # lien 10.134.98.158/rest/
 
 # restaurants/
-## index.php (pas besoin de le mettre) (method GET)
+## index.php (method GET)
 ### input
 * no inputs
 ### output
@@ -24,7 +24,7 @@
 * message : string
 
 # ecoles/
-## index.php (pas besoin de le mettre) (method GET)
+## index.php (method GET)
 ### input
 * no inputs
 ### output
@@ -42,7 +42,7 @@
 * message : string
 
 # menus/
-## index.php (pas besoin de le mettre) (method GET)
+## index.php (method GET)
 ### input
 * no inputs
 ### output
@@ -65,14 +65,14 @@
 * message : string
 
 # livraison/
-## index.php (pas besoin de le mettre) (method GET)
+## index.php (method GET)
 ### input
 * id (id du Restaurant) : int
 ### output
 * livraisonRestaurant : boolean
 
 # avis/
-## create.php (pas besoin de le mettre)
+## create.php (method POST)
 ### input
 * commentaireAvis : string
 * noteQualiteAvis : double
@@ -83,7 +83,7 @@
 * no output
 
 # site/
-## index.php (pas besoin de le mettre) (method GET)
+## index.php (method GET)
 ### input
 * id (id du Restaurant) : int
 ### output
