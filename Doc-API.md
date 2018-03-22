@@ -1,7 +1,7 @@
 # lien 10.134.98.158/rest/
 
 # restaurants/
-## create.php
+## create.php (method POST)
 * nom : string
 * lon (longitude) : float
 * lat (latitude) : float
@@ -9,7 +9,7 @@
 * condition : string
 
 # ecoles/
-## create.php
+## create.php (method POST)
 * nom : string
 * lon (longitude) : float
 * lat (latitude) : float
