@@ -47,7 +47,7 @@
 ## index.php (method GET)
 ### input
 * no inputs
-* (/?idRestaurant va retrouner les menus du restaurant. ex: /?2 va retourner les menus du restaurant avec l'id 2)
+* ( /?idRestaurant retroune les menus du restaurant. ex-> /?2 retourne les menus du restaurant avec l'id 2)
 ### output
 * idMenu : int
 * nomMenu : string
