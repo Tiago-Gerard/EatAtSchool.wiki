@@ -1,18 +1,18 @@
-#I.FA - P3A
+# I.FA - P3A
 
-> `Jamal Albadri`
-> `Constantin Herrmann`
-> `David Leal`
-> `Tiago Gerard`
-> `Florent Beney`
-> `Denis Gremaud`
-> `Ottavio Buonomo`
-> `Aïssa Bovet`
+* Jamal Albadri
+* Constantin Herrmann
+* David Leal
+* Tiago Gerard
+* Florent Beney
+* Denis Gremaud
+* Ottavio Buonomo
+* Aïssa Bovet
 
-#I.DA - P3D
+# I.DA - P3D
 
-Clément Christensen
-Gaël Mariot
-Anthony Chevrolet
-Raphaël Lopes
-Yannis Perrin
+* Clément Christensen
+* Gaël Mariot
+* Anthony Chevrolet
+* Raphaël Lopes
+* Yannis Perrin
