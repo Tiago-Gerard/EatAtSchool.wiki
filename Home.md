@@ -13,6 +13,8 @@ Serveur proxmox: Stockage du service WEB et de la base de données.
      * Lien: 10.134.98.158/phpmyadmin
      * Utilisateur: admin  
      * Mot de passe: eatatschool
+
+
 ### Stockage doc
 Google Drive: Stockage des différents documents du projet.  
 ### Versioning & backup
