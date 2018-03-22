@@ -1,4 +1,4 @@
-### restaurants
+# restaurants
 ## create.php
 * nom : string
 * lon (longitude) : float
@@ -6,7 +6,7 @@
 * livraison : boolean
 * condition : string
 
-### ecoles
+# ecoles
 ## create.php
 * nom : string
 * lon (longitude) : float
